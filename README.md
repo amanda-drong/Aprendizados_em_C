@@ -16,7 +16,9 @@ Registrar minha evolução na programação, praticar os conceitos estudados e c
 - [x] Operadores relacionais e lógicos
 - [x] Estrutura de seleção (`switch`, `case` e `default`)
 - [x] Estruturas de repetição (`for`, `while` e `do-while`)
-- [ ] Vetores e matrizes
+- [x] Estruturas e registros (`struct`)
+- [x] Vetores
+- [ ] Matrizes
 - [ ] Funções
 
 *Os tópicos serão atualizados conforme meu progresso nos estudos.*
@@ -34,10 +36,13 @@ Aprendizados_em_C/
 ├── Calculo_de_Juros/
 ├── Condicionais/
 ├── Calculadora/
-└── Estruturas_de_Repeticao/
-    ├── While/
-    ├── Do_While/
-    └── For/
+├── Estruturas_de_Repeticao/
+│   ├── While/
+│   ├── Do_While/
+│   └── For/
+└── Atividades_Academicas/
+    └── Atividade_1/
+        └── boletim_escolar.c
 ```
 
 A estrutura será ampliada conforme novos exercícios forem desenvolvidos.
