@@ -41,7 +41,6 @@ Aprendizados_em_C/
 │   ├── Do_While/
 │   └── For/
 └── Atividades_Academicas/
-    └── Atividade_1/
         └── boletim_escolar.c
 ```
 
