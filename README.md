@@ -40,8 +40,8 @@ Aprendizados_em_C/
 │   ├── While/
 │   ├── Do_While/
 │   └── For/
-└── Atividades_Academicas/
-        └── boletim_escolar.c
+├── Atividades_Academicas/
+└── Vetor/
 ```
 
 A estrutura será ampliada conforme novos exercícios forem desenvolvidos.
