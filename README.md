@@ -42,6 +42,7 @@ Aprendizados_em_C/
 │   └── For/
 ├── Hello_World/
 ├── String/
+├── Matriz/
 └── Vetor/
 ```
 
