@@ -29,18 +29,19 @@ Os exercícios estão separados em pastas, com nomes que identificam o conteúdo
 
 ```text
 Aprendizados_em_C/
-├── Hello_World/
-├── Entrada_de_Dados/
 ├── Antecessor_e_Sucessor/
+├── Atividades_Acadêmicas/
+├── Calculadora/
 ├── Calculo_da_Media/
 ├── Calculo_de_Juros/
 ├── Condicionais/
-├── Calculadora/
+├── Entrada_de_Dados/
 ├── Estruturas_de_Repeticao/
 │   ├── While/
 │   ├── Do_While/
 │   └── For/
-├── Atividades_Academicas/
+├── Hello_World/
+├── String/
 └── Vetor/
 ```
 
